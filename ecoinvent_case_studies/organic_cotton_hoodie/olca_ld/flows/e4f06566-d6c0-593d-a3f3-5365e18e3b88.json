@@ -1,0 +1,20 @@
+{
+  "@type": "Flow",
+  "@id": "e4f06566-d6c0-593d-a3f3-5365e18e3b88",
+  "category": "Organic cotton hoodie",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-12-28T00:00:00Z",
+  "name": "Hoodie distribution to Berlin",
+  "version": "01.00.000"
+}

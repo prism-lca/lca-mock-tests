@@ -1,0 +1,265 @@
+{
+  "@type": "Process",
+  "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+  "category": "Organic cotton hoodie",
+  "description": "Report Table 11 (captioned 'yarn production' in the report).",
+  "exchanges": [
+    {
+      "amount": 1.0,
+      "flow": {
+        "@type": "Flow",
+        "@id": "ec73bc0c-e628-57ac-ba63-deedef856659",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Knit fabric, organic cotton"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 1,
+      "isInput": false,
+      "isQuantitativeReference": true,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.025,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+        "name": "Yarn production, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "2d6a6152-3205-5ab0-9ea9-ec5a0ad23255",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Yarn, organic cotton"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 2,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "33e79175-3d8c-3f6d-b5b6-0abffa0683bc",
+        "name": "batch dyeing, fibre, cotton | batch dyeing, fibre, cotton | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "5012b3d2-72fb-40ca-ae1f-1f471bc3b36a",
+        "flowType": "PRODUCT_FLOW",
+        "name": "batch dyeing, fibre, cotton"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 3,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.659,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "d14c6160-4317-3cc4-9782-eba93a251fe0",
+        "name": "market group for electricity, low voltage | electricity, low voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "d69294d7-8d64-4915-a896-9996a014c410",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, low voltage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "f6811440-ee37-11de-8a39-0800200c9a66",
+        "name": "Energy"
+      },
+      "internalId": 4,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "86ad2244-1f0e-4912-af53-7865283103e4",
+        "name": "kWh"
+      }
+    },
+    {
+      "amount": 0.185937,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "7c512281-452e-38e8-9873-d683b6b8c9c7",
+        "name": "market for diesel, burned in diesel-electric generating set, 18.5kW | diesel, burned in diesel-electric generating set, 18.5kW | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "533392d3-8fa6-44bb-9b79-b14c0a0e66e0",
+        "flowType": "PRODUCT_FLOW",
+        "name": "diesel, burned in diesel-electric generating set, 18.5kW"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "f6811440-ee37-11de-8a39-0800200c9a66",
+        "name": "Energy"
+      },
+      "internalId": 5,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "52765a6c-3896-43c2-b2f4-c679acf13efe",
+        "name": "MJ"
+      }
+    },
+    {
+      "amount": 3.85e-05,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "6d478613-f3c2-36b6-9046-7bb5d6cef7d0",
+        "name": "market for building, hall | building, hall | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "d72638dc-71b8-4c4f-b5c7-72cbe6bdd145",
+        "flowType": "PRODUCT_FLOW",
+        "name": "building, hall"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-19da-a746-0800200c9a66",
+        "name": "Area"
+      },
+      "internalId": 6,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "3ce61faa-5716-41c1-aef6-b5920054acc9",
+        "name": "m2"
+      }
+    },
+    {
+      "amount": 0.00049,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "85030666-318d-3faa-bdc5-8952c7f381d6",
+        "name": "market for lubricating oil | lubricating oil | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "ea75b944-c676-4a13-85b8-2bea98f765a4",
+        "flowType": "PRODUCT_FLOW",
+        "name": "lubricating oil"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 7,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.00049,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "23e9c8fb-84ec-38f6-91f0-38826d90fc16",
+        "name": "market for waste mineral oil | waste mineral oil | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "1b30b018-ac39-41f4-a9e0-92057eef8bb8",
+        "flowType": "WASTE_FLOW",
+        "name": "waste mineral oil"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 8,
+      "isInput": false,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.025,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "0058f6e7-333e-307a-a3d0-9e8aa96e63cf",
+        "name": "market for waste yarn and waste textile | waste yarn and waste textile | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "8f102ac5-ccae-4018-9a67-abfa113aa2b9",
+        "flowType": "WASTE_FLOW",
+        "name": "waste yarn and waste textile"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 9,
+      "isInput": false,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    }
+  ],
+  "lastChange": "2026-12-28T00:00:00Z",
+  "lastInternalId": 9,
+  "location": {
+    "@type": "Location",
+    "@id": "13b5bfe9-6f3e-3fe4-91c9-f66f4a582adf",
+    "name": "India"
+  },
+  "name": "Knitting and dyeing, organic cotton",
+  "parameters": [],
+  "processType": "UNIT_PROCESS",
+  "version": "01.00.000"
+}

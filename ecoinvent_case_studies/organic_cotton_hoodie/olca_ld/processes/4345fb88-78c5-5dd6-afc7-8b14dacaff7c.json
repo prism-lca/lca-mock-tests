@@ -1,0 +1,293 @@
+{
+  "@type": "Process",
+  "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+  "category": "Organic cotton hoodie",
+  "description": "Report Table 6. Zipper (brass) 20.52 g, resin 23.24 g.",
+  "exchanges": [
+    {
+      "amount": 1.0,
+      "flow": {
+        "@type": "Flow",
+        "@id": "cf73ee01-58b0-5bdf-b707-197f12d74bcf",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Manufactured hoodie"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "internalId": 1,
+      "isInput": false,
+      "isQuantitativeReference": true,
+      "unit": {
+        "@type": "Unit",
+        "@id": "6dabe201-aaac-4509-92f0-d00c26cb72ab",
+        "name": "Item(s)"
+      }
+    },
+    {
+      "amount": 0.78957632,
+      "amountFormula": "0.70624*1.118",
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "ec73bc0c-e628-57ac-ba63-deedef856659",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Knit fabric, organic cotton"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 2,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.02052,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "099b9270-ec42-358b-a08e-0eb3adf69cc0",
+        "name": "market for brass | brass | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "57771ae0-5e8b-47be-bb73-ba59f2bf8cc8",
+        "flowType": "PRODUCT_FLOW",
+        "name": "brass"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 3,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.02052,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "fb4f39a0-b5c9-3a06-9a0b-ac5ee74cb7fc",
+        "name": "market for metal working, average for copper product manufacturing | metal working, average for copper product manufacturing | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "ec161f58-adae-4afc-ba38-14659925b080",
+        "flowType": "PRODUCT_FLOW",
+        "name": "metal working, average for copper product manufacturing"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 4,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.02324,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f57cd871-b070-3def-94fa-0b1ffedeb2ba",
+        "name": "market for polyester resin, unsaturated | polyester resin, unsaturated | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "4bf60736-bc87-4e3d-8d34-ea8bcc46f551",
+        "flowType": "PRODUCT_FLOW",
+        "name": "polyester resin, unsaturated"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 5,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 2.472,
+      "amountFormula": "2.472*western_grid",
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "f584a684-637c-379d-a0aa-4b569557b057",
+        "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, medium voltage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "f6811440-ee37-11de-8a39-0800200c9a66",
+        "name": "Energy"
+      },
+      "internalId": 6,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "52765a6c-3896-43c2-b2f4-c679acf13efe",
+        "name": "MJ"
+      }
+    },
+    {
+      "amount": 0.0,
+      "amountFormula": "2.472*eastern_grid",
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "cfbf4fbe-a9bf-3a88-bdb4-4c43cc4ae7e3",
+        "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, medium voltage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "f6811440-ee37-11de-8a39-0800200c9a66",
+        "name": "Energy"
+      },
+      "internalId": 7,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "52765a6c-3896-43c2-b2f4-c679acf13efe",
+        "name": "MJ"
+      }
+    },
+    {
+      "amount": 0.039478816,
+      "amountFormula": "0.70624*1.118*0.001*50",
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "5ba80a2e-8e1b-34f4-93c7-a53bd40cc619",
+        "name": "market for transport, freight, lorry 16-32 metric ton, EURO4 | transport, freight, lorry 16-32 metric ton, EURO4 | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "fb655769-10d8-446b-87f8-44ca60e20ed9",
+        "flowType": "PRODUCT_FLOW",
+        "name": "transport, freight, lorry 16-32 metric ton, EURO4"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "838aaa20-0117-11db-92e3-0800200c9a66",
+        "name": "Goods transport (mass*distance)"
+      },
+      "internalId": 8,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "0dea4ed8-bb6b-4049-b2b4-b2c413ef2180",
+        "name": "t*km"
+      }
+    },
+    {
+      "amount": 0.08333631999999999,
+      "amountFormula": "0.118*0.70624",
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "0058f6e7-333e-307a-a3d0-9e8aa96e63cf",
+        "name": "market for waste yarn and waste textile | waste yarn and waste textile | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "8f102ac5-ccae-4018-9a67-abfa113aa2b9",
+        "flowType": "WASTE_FLOW",
+        "name": "waste yarn and waste textile"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 9,
+      "isInput": false,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    }
+  ],
+  "lastChange": "2026-12-28T00:00:00Z",
+  "lastInternalId": 9,
+  "location": {
+    "@type": "Location",
+    "@id": "13b5bfe9-6f3e-3fe4-91c9-f66f4a582adf",
+    "name": "India"
+  },
+  "name": "Hoodie manufacturing",
+  "parameters": [
+    {
+      "@type": "Parameter",
+      "@id": "5fa088c7-1f98-55d1-a385-129e87c6e31c",
+      "description": "1 = made in Maharashtra (base case), else 0",
+      "isInputParameter": true,
+      "lastChange": "2026-12-28T00:00:00Z",
+      "name": "western_grid",
+      "parameterScope": "PROCESS_SCOPE",
+      "value": 1.0,
+      "version": "01.00.000"
+    },
+    {
+      "@type": "Parameter",
+      "@id": "9cddf132-2e1b-58a6-afef-f13987e44e3a",
+      "description": "1 = made in Odisha, else 0",
+      "isInputParameter": true,
+      "lastChange": "2026-12-28T00:00:00Z",
+      "name": "eastern_grid",
+      "parameterScope": "PROCESS_SCOPE",
+      "value": 0.0,
+      "version": "01.00.000"
+    }
+  ],
+  "processType": "UNIT_PROCESS",
+  "version": "01.00.000"
+}

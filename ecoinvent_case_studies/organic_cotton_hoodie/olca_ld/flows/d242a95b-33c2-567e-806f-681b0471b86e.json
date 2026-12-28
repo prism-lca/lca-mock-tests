@@ -1,0 +1,20 @@
+{
+  "@type": "Flow",
+  "@id": "d242a95b-33c2-567e-806f-681b0471b86e",
+  "category": "Organic cotton hoodie",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-12-28T00:00:00Z",
+  "name": "Washed clothes",
+  "version": "01.00.000"
+}

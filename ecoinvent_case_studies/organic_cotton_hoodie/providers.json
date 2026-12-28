@@ -1,0 +1,37 @@
+{
+  "background": {
+    "name": "ecoinvent 3.8 cutoff unit",
+    "openlca_database": "ecoinvent 3.8 cutoff unit.zolca",
+    "openlca_database_sha256": "ed990ecf30efd307f123cd0f838633b09df9f60b1f0aad6cf59d9c9fab9e35a7"
+  },
+  "providers": {
+    "barge": {"process_uuid": "6adfcce0-f2ab-3d4b-95f6-bef847effaf0", "flow_uuid": "068bf76a-bfaa-435c-85ed-3d2bb2c4bb4f", "flow_name": "transport, freight, inland waterways, barge", "location": "RoW", "unit": "t*km"},
+    "batch_dyeing": {"process_uuid": "33e79175-3d8c-3f6d-b5b6-0abffa0683bc", "flow_uuid": "5012b3d2-72fb-40ca-ae1f-1f471bc3b36a", "flow_name": "batch dyeing, fibre, cotton", "activity": "batch dyeing, fibre, cotton", "location": "IN", "unit": "kg"},
+    "brass": {"process_uuid": "099b9270-ec42-358b-a08e-0eb3adf69cc0", "flow_uuid": "57771ae0-5e8b-47be-bb73-ba59f2bf8cc8", "flow_name": "brass", "location": "RoW", "unit": "kg"},
+    "building_hall": {"process_uuid": "6d478613-f3c2-36b6-9046-7bb5d6cef7d0", "flow_uuid": "d72638dc-71b8-4c4f-b5c7-72cbe6bdd145", "flow_name": "building, hall", "location": "GLO", "unit": "m2"},
+    "container_ship": {"process_uuid": "ab0765e4-4652-3396-851b-51105da2126c", "flow_uuid": "2741cea8-327f-4e0f-9401-b10858dc68f8", "flow_name": "transport, freight, sea, container ship", "location": "GLO", "unit": "t*km"},
+    "diesel_generator": {"process_uuid": "7c512281-452e-38e8-9873-d683b6b8c9c7", "flow_uuid": "533392d3-8fa6-44bb-9b79-b14c0a0e66e0", "flow_name": "diesel, burned in diesel-electric generating set, 18.5kW", "location": "GLO", "unit": "MJ"},
+    "electricity_de": {"process_uuid": "ca57a645-12e6-37c8-bbfb-cec00e47ded6", "flow_uuid": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d", "flow_name": "electricity, medium voltage", "location": "DE", "unit": "kWh"},
+    "electricity_in_east": {"process_uuid": "cfbf4fbe-a9bf-3a88-bdb4-4c43cc4ae7e3", "flow_uuid": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d", "flow_name": "electricity, medium voltage", "location": "IN-Eastern grid", "unit": "MJ"},
+    "electricity_in_low": {"process_uuid": "d14c6160-4317-3cc4-9782-eba93a251fe0", "flow_uuid": "d69294d7-8d64-4915-a896-9996a014c410", "flow_name": "electricity, low voltage", "activity": "market group for electricity, low voltage", "location": "IN", "unit": "kWh"},
+    "electricity_in_west": {"process_uuid": "f584a684-637c-379d-a0aa-4b569557b057", "flow_uuid": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d", "flow_name": "electricity, medium voltage", "location": "IN-Western grid", "unit": "MJ"},
+    "ldpe_film": {"process_uuid": "a68c4922-5c17-3a75-bb29-90fc1d5d328c", "flow_uuid": "3ce1a817-4ae8-4edc-bf8b-cb1b5d853410", "flow_name": "packaging film, low density polyethylene", "location": "GLO", "unit": "kg"},
+    "lorry": {"process_uuid": "5ba80a2e-8e1b-34f4-93c7-a53bd40cc619", "flow_uuid": "fb655769-10d8-446b-87f8-44ca60e20ed9", "flow_name": "transport, freight, lorry 16-32 metric ton, EURO4", "location": "RoW", "unit": "t*km"},
+    "lubricating_oil": {"process_uuid": "85030666-318d-3faa-bdc5-8952c7f381d6", "flow_uuid": "ea75b944-c676-4a13-85b8-2bea98f765a4", "flow_name": "lubricating oil", "location": "RoW", "unit": "kg"},
+    "metal_working": {"process_uuid": "fb4f39a0-b5c9-3a06-9a0b-ac5ee74cb7fc", "flow_uuid": "ec161f58-adae-4afc-ba38-14659925b080", "flow_name": "metal working, average for copper product manufacturing", "location": "GLO", "unit": "kg"},
+    "municipal_waste": {"process_uuid": "401bb702-0f21-3b2f-aabb-b1f17a7168c5", "flow_uuid": "27da8130-82ba-485c-a800-b89efdcb0491", "flow_name": "municipal solid waste", "location": "DE", "unit": "kg", "waste": true},
+    "organic_fibre": {"process_uuid": "461dd4a9-7108-376d-8605-d65a11eb4283", "flow_uuid": "837da5c9-94c1-450a-971d-12321506bbc7", "flow_name": "fibre, cotton, organic", "location": "GLO", "unit": "kg"},
+    "polyester_resin": {"process_uuid": "f57cd871-b070-3def-94fa-0b1ffedeb2ba", "flow_uuid": "4bf60736-bc87-4e3d-8d34-ea8bcc46f551", "flow_name": "polyester resin, unsaturated", "location": "RoW", "unit": "kg"},
+    "surfactant": {"process_uuid": "479cba99-2bb3-362e-be97-c57b367a33fd", "flow_uuid": "3fc068d9-71cf-5f55-8e15-1675bbc38caf", "flow_name": "non-ionic surfactant", "location": "GLO", "unit": "kg"},
+    "tap_water": {"process_uuid": "242cdfa3-a6c6-3330-9b6b-d3de16eee48f", "flow_uuid": "c5adb1fb-872e-4446-a3bb-c4b61aa4bd45", "flow_name": "tap water", "location": "Europe without Switzerland", "unit": "kg"},
+    "waste_mineral_oil": {"process_uuid": "23e9c8fb-84ec-38f6-91f0-38826d90fc16", "flow_uuid": "1b30b018-ac39-41f4-a9e0-92057eef8bb8", "flow_name": "waste mineral oil", "location": "RoW", "unit": "kg", "waste": true},
+    "waste_polyethylene": {"process_uuid": "518f8f99-4af4-3f80-979f-09d56c05121d", "flow_uuid": "7ee0ddc3-924d-4339-b9bf-7856af6a698f", "flow_name": "waste polyethylene", "location": "DE", "unit": "kg", "waste": true},
+    "waste_textile": {"process_uuid": "0058f6e7-333e-307a-a3d0-9e8aa96e63cf", "flow_uuid": "8f102ac5-ccae-4018-9a67-abfa113aa2b9", "flow_name": "waste yarn and waste textile", "location": "GLO", "unit": "kg", "waste": true},
+    "wastewater": {"process_uuid": "fe6d904b-a415-34c3-b635-a8fe01f4e46a", "flow_uuid": "f33b4dc5-f3af-4ca8-aeff-3deeb7159ec1", "flow_name": "wastewater, from residence", "location": "RoW", "unit": "m3", "waste": true}
+  },
+  "elementary_flows": {
+    "well_water": {"flow_uuid": "67c40aae-d403-464d-9649-c12695e43ad8", "flow_name": "Water, well, in ground", "unit": "m3"},
+    "water_to_air_urban": {"flow_uuid": "5d368100-b1bc-4456-8420-e469edccf349", "flow_name": "Water", "unit": "m3"},
+    "water_to_air": {"flow_uuid": "075e433b-4be4-448e-9510-9a5029c1ce94", "flow_name": "Water", "unit": "m3"}
+  }
+}

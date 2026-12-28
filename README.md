@@ -180,6 +180,15 @@ even though the included LCIA categories do not characterize it.
 |---|---|
 | `plastic_broom` | Imports a foreground-only JSON-LD process after BAFU-2026 v1, links PLA, nylon 6, and freight to three real BAFU providers, and checks EF v3.1 climate change and acidification. |
 
+## ecoinvent integration case studies
+
+| Case study | Tests |
+|---|---|
+| `organic_cotton_hoodie` | Rebuilds GreenDelta's 2022 organic cotton hoodie LCA as 7 linked foreground processes over ecoinvent 3.8 cut-off, with waste flows, formulas, and five parameter-set scenarios, and compares EF 3.0 results with the published report. |
+
+These need the licensed ecoinvent database, which must never be committed. See
+the [case study README](ecoinvent_case_studies/organic_cotton_hoodie/README.md).
+
 ## Releases
 
 The four MCP-aligned case studies are published as individual

@@ -1,0 +1,177 @@
+{
+  "@type": "Process",
+  "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+  "category": "Organic cotton hoodie",
+  "description": "Report Table 10. One 750 g organic cotton 2XL hoodie, made in India, used in Berlin for one year, washed weekly at 60 C and air-dried.",
+  "exchanges": [
+    {
+      "amount": 1.0,
+      "flow": {
+        "@type": "Flow",
+        "@id": "ca8d3ca0-50b4-5edd-8c03-8f55d5ea2476",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Hoodie, used for 1 year"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "internalId": 1,
+      "isInput": false,
+      "isQuantitativeReference": true,
+      "unit": {
+        "@type": "Unit",
+        "@id": "6dabe201-aaac-4509-92f0-d00c26cb72ab",
+        "name": "Item(s)"
+      }
+    },
+    {
+      "amount": 1.0,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "cf73ee01-58b0-5bdf-b707-197f12d74bcf",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Manufactured hoodie"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "internalId": 2,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "6dabe201-aaac-4509-92f0-d00c26cb72ab",
+        "name": "Item(s)"
+      }
+    },
+    {
+      "amount": 1.0,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "cd9017ae-0b89-5ca8-abcf-8554c295e78f",
+        "name": "Hoodie distribution",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "e4f06566-d6c0-593d-a3f3-5365e18e3b88",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Hoodie distribution to Berlin"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "internalId": 3,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "6dabe201-aaac-4509-92f0-d00c26cb72ab",
+        "name": "Item(s)"
+      }
+    },
+    {
+      "amount": 61.578947368421055,
+      "amountFormula": "washes*0.75*6/filling",
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+        "name": "Clothes washing",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "d242a95b-33c2-567e-806f-681b0471b86e",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Washed clothes"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 4,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 1.0,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "1006efc3-7a68-5957-8c4d-a7780942a174",
+        "name": "Hoodie end of life",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "f141cfec-1097-595a-a80b-16e03bf2b3dc",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Hoodie disposal"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+        "name": "Number of items"
+      },
+      "internalId": 5,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "6dabe201-aaac-4509-92f0-d00c26cb72ab",
+        "name": "Item(s)"
+      }
+    }
+  ],
+  "lastChange": "2026-12-28T00:00:00Z",
+  "lastInternalId": 5,
+  "location": {
+    "@type": "Location",
+    "@id": "56bca136-90bb-3a77-9abb-7ce558af711e",
+    "name": "Global"
+  },
+  "name": "Hoodie life cycle",
+  "parameters": [
+    {
+      "@type": "Parameter",
+      "@id": "16832160-3e47-5be0-a3d8-2d46580a6e27",
+      "description": "Number of washes in the year",
+      "isInputParameter": true,
+      "lastChange": "2026-12-28T00:00:00Z",
+      "name": "washes",
+      "parameterScope": "PROCESS_SCOPE",
+      "value": 52.0,
+      "version": "01.00.000"
+    },
+    {
+      "@type": "Parameter",
+      "@id": "f52e2624-22e9-55a5-853b-a3e2663097a4",
+      "description": "kg of clothes per load in a 6 kg machine",
+      "isInputParameter": true,
+      "lastChange": "2026-12-28T00:00:00Z",
+      "name": "filling",
+      "parameterScope": "PROCESS_SCOPE",
+      "value": 3.8,
+      "version": "01.00.000"
+    }
+  ],
+  "processType": "UNIT_PROCESS",
+  "version": "01.00.000"
+}

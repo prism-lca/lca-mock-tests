@@ -1,0 +1,20 @@
+{
+  "@type": "Flow",
+  "@id": "2d6a6152-3205-5ab0-9ea9-ec5a0ad23255",
+  "category": "Organic cotton hoodie",
+  "flowProperties": [
+    {
+      "conversionFactor": 1.0,
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "isRefFlowProperty": true
+    }
+  ],
+  "flowType": "PRODUCT_FLOW",
+  "lastChange": "2026-12-28T00:00:00Z",
+  "name": "Yarn, organic cotton",
+  "version": "01.00.000"
+}

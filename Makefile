@@ -3,7 +3,7 @@ RUN := uv run python
 
 .PHONY: build release check clean all all-build all-release all-check all-clean \
 	bafu-build bafu-release bafu-prepare bafu-check bafu-clean openlca-check openlca-foreground \
-	openlca-bafu
+	openlca-bafu ecoinvent-build ecoinvent-release ecoinvent-check
 
 # Usage: make build CASE=cotton_fiber
 build:
@@ -32,6 +32,17 @@ bafu-check:
 
 bafu-clean:
 	rm -rf bafu_case_studies/$(CASE)/mock_lca.zip bafu_case_studies/$(CASE)/$(CASE)_bafu.zip
+
+# ecoinvent-backed cases: need the licensed .zolca and the openLCA desktop app.
+# Override the database path with DB="/path/to/ecoinvent 3.8 cutoff unit.zolca"
+ecoinvent-build:
+	$(RUN) ecoinvent_case_studies/$(CASE)/build.py
+
+ecoinvent-release:
+	$(RUN) scripts/make_release.py ecoinvent_case_studies/$(CASE) $(CASE)_ecoinvent
+
+ecoinvent-check:
+	$(RUN) scripts/check_ecoinvent_case_study.py ecoinvent_case_studies/$(CASE) $(if $(DB),--database "$(DB)",)
 
 # End-to-end checks in a disposable openLCA gdt-server database.
 openlca-check:

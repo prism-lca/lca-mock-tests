@@ -1,0 +1,1419 @@
+{
+  "@type": "ProductSystem",
+  "@id": "41a03b76-ef13-5488-bf0f-c09543d42100",
+  "category": "Organic cotton hoodie",
+  "description": "INCOMPLETE UNTIL EXPANDED: holds only the foreground and its direct ecoinvent links. Complete the supply chain, or create a new product system from 'Hoodie life cycle', before calculating.",
+  "lastChange": "2026-12-28T00:00:00Z",
+  "name": "Organic cotton hoodie - ecoinvent 3.8 cut-off (foreground seed)",
+  "parameterSets": [
+    {
+      "isBaseline": true,
+      "name": "Base case",
+      "parameters": [
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "western_grid",
+          "value": 1.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "eastern_grid",
+          "value": 0.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "wash_electricity",
+          "value": 0.32
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "tumble_dryer",
+          "value": 0.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "washes",
+          "value": 52.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "filling",
+          "value": 3.8
+        }
+      ]
+    },
+    {
+      "isBaseline": false,
+      "name": "Made in Odisha",
+      "parameters": [
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "western_grid",
+          "value": 0.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "eastern_grid",
+          "value": 1.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "wash_electricity",
+          "value": 0.32
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "tumble_dryer",
+          "value": 0.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "washes",
+          "value": 52.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "filling",
+          "value": 3.8
+        }
+      ]
+    },
+    {
+      "isBaseline": false,
+      "name": "Full load",
+      "parameters": [
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "western_grid",
+          "value": 1.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "eastern_grid",
+          "value": 0.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "wash_electricity",
+          "value": 0.32
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "tumble_dryer",
+          "value": 0.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "washes",
+          "value": 52.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "filling",
+          "value": 6.0
+        }
+      ]
+    },
+    {
+      "isBaseline": false,
+      "name": "Less cycles",
+      "parameters": [
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "western_grid",
+          "value": 1.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "eastern_grid",
+          "value": 0.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "wash_electricity",
+          "value": 0.32
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "tumble_dryer",
+          "value": 0.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "washes",
+          "value": 26.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "filling",
+          "value": 3.8
+        }
+      ]
+    },
+    {
+      "isBaseline": false,
+      "name": "Tumble-dryer",
+      "parameters": [
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "western_grid",
+          "value": 1.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+            "name": "Hoodie manufacturing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "eastern_grid",
+          "value": 0.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "wash_electricity",
+          "value": 0.32
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+            "name": "Clothes washing",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "tumble_dryer",
+          "value": 1.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "washes",
+          "value": 52.0
+        },
+        {
+          "context": {
+            "@type": "Process",
+            "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+            "name": "Hoodie life cycle",
+            "processType": "UNIT_PROCESS"
+          },
+          "name": "filling",
+          "value": 3.8
+        }
+      ]
+    }
+  ],
+  "processLinks": [
+    {
+      "exchange": {
+        "internalId": 2
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "837da5c9-94c1-450a-971d-12321506bbc7",
+        "flowType": "PRODUCT_FLOW",
+        "name": "fibre, cotton, organic"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+        "name": "Yarn production, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "461dd4a9-7108-376d-8605-d65a11eb4283",
+        "name": "market for fibre, cotton, organic | fibre, cotton, organic | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 3
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "d69294d7-8d64-4915-a896-9996a014c410",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, low voltage"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+        "name": "Yarn production, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "d14c6160-4317-3cc4-9782-eba93a251fe0",
+        "name": "market group for electricity, low voltage | electricity, low voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 4
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "533392d3-8fa6-44bb-9b79-b14c0a0e66e0",
+        "flowType": "PRODUCT_FLOW",
+        "name": "diesel, burned in diesel-electric generating set, 18.5kW"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+        "name": "Yarn production, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "7c512281-452e-38e8-9873-d683b6b8c9c7",
+        "name": "market for diesel, burned in diesel-electric generating set, 18.5kW | diesel, burned in diesel-electric generating set, 18.5kW | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 5
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "d72638dc-71b8-4c4f-b5c7-72cbe6bdd145",
+        "flowType": "PRODUCT_FLOW",
+        "name": "building, hall"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+        "name": "Yarn production, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "6d478613-f3c2-36b6-9046-7bb5d6cef7d0",
+        "name": "market for building, hall | building, hall | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 6
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "ea75b944-c676-4a13-85b8-2bea98f765a4",
+        "flowType": "PRODUCT_FLOW",
+        "name": "lubricating oil"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+        "name": "Yarn production, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "85030666-318d-3faa-bdc5-8952c7f381d6",
+        "name": "market for lubricating oil | lubricating oil | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 7
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "1b30b018-ac39-41f4-a9e0-92057eef8bb8",
+        "flowType": "WASTE_FLOW",
+        "name": "waste mineral oil"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+        "name": "Yarn production, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "23e9c8fb-84ec-38f6-91f0-38826d90fc16",
+        "name": "market for waste mineral oil | waste mineral oil | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 8
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "8f102ac5-ccae-4018-9a67-abfa113aa2b9",
+        "flowType": "WASTE_FLOW",
+        "name": "waste yarn and waste textile"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+        "name": "Yarn production, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "0058f6e7-333e-307a-a3d0-9e8aa96e63cf",
+        "name": "market for waste yarn and waste textile | waste yarn and waste textile | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 2
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "2d6a6152-3205-5ab0-9ea9-ec5a0ad23255",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Yarn, organic cotton"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+        "name": "Yarn production, organic cotton",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 3
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "5012b3d2-72fb-40ca-ae1f-1f471bc3b36a",
+        "flowType": "PRODUCT_FLOW",
+        "name": "batch dyeing, fibre, cotton"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "33e79175-3d8c-3f6d-b5b6-0abffa0683bc",
+        "name": "batch dyeing, fibre, cotton | batch dyeing, fibre, cotton | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 4
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "d69294d7-8d64-4915-a896-9996a014c410",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, low voltage"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "d14c6160-4317-3cc4-9782-eba93a251fe0",
+        "name": "market group for electricity, low voltage | electricity, low voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 5
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "533392d3-8fa6-44bb-9b79-b14c0a0e66e0",
+        "flowType": "PRODUCT_FLOW",
+        "name": "diesel, burned in diesel-electric generating set, 18.5kW"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "7c512281-452e-38e8-9873-d683b6b8c9c7",
+        "name": "market for diesel, burned in diesel-electric generating set, 18.5kW | diesel, burned in diesel-electric generating set, 18.5kW | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 6
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "d72638dc-71b8-4c4f-b5c7-72cbe6bdd145",
+        "flowType": "PRODUCT_FLOW",
+        "name": "building, hall"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "6d478613-f3c2-36b6-9046-7bb5d6cef7d0",
+        "name": "market for building, hall | building, hall | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 7
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "ea75b944-c676-4a13-85b8-2bea98f765a4",
+        "flowType": "PRODUCT_FLOW",
+        "name": "lubricating oil"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "85030666-318d-3faa-bdc5-8952c7f381d6",
+        "name": "market for lubricating oil | lubricating oil | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 8
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "1b30b018-ac39-41f4-a9e0-92057eef8bb8",
+        "flowType": "WASTE_FLOW",
+        "name": "waste mineral oil"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "23e9c8fb-84ec-38f6-91f0-38826d90fc16",
+        "name": "market for waste mineral oil | waste mineral oil | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 9
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "8f102ac5-ccae-4018-9a67-abfa113aa2b9",
+        "flowType": "WASTE_FLOW",
+        "name": "waste yarn and waste textile"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "0058f6e7-333e-307a-a3d0-9e8aa96e63cf",
+        "name": "market for waste yarn and waste textile | waste yarn and waste textile | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 2
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "ec73bc0c-e628-57ac-ba63-deedef856659",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Knit fabric, organic cotton"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+        "name": "Knitting and dyeing, organic cotton",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 3
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "57771ae0-5e8b-47be-bb73-ba59f2bf8cc8",
+        "flowType": "PRODUCT_FLOW",
+        "name": "brass"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "099b9270-ec42-358b-a08e-0eb3adf69cc0",
+        "name": "market for brass | brass | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 4
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "ec161f58-adae-4afc-ba38-14659925b080",
+        "flowType": "PRODUCT_FLOW",
+        "name": "metal working, average for copper product manufacturing"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "fb4f39a0-b5c9-3a06-9a0b-ac5ee74cb7fc",
+        "name": "market for metal working, average for copper product manufacturing | metal working, average for copper product manufacturing | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 5
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "4bf60736-bc87-4e3d-8d34-ea8bcc46f551",
+        "flowType": "PRODUCT_FLOW",
+        "name": "polyester resin, unsaturated"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "f57cd871-b070-3def-94fa-0b1ffedeb2ba",
+        "name": "market for polyester resin, unsaturated | polyester resin, unsaturated | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 6
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, medium voltage"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "f584a684-637c-379d-a0aa-4b569557b057",
+        "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 7
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, medium voltage"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "cfbf4fbe-a9bf-3a88-bdb4-4c43cc4ae7e3",
+        "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 8
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "fb655769-10d8-446b-87f8-44ca60e20ed9",
+        "flowType": "PRODUCT_FLOW",
+        "name": "transport, freight, lorry 16-32 metric ton, EURO4"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "5ba80a2e-8e1b-34f4-93c7-a53bd40cc619",
+        "name": "market for transport, freight, lorry 16-32 metric ton, EURO4 | transport, freight, lorry 16-32 metric ton, EURO4 | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 9
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "8f102ac5-ccae-4018-9a67-abfa113aa2b9",
+        "flowType": "WASTE_FLOW",
+        "name": "waste yarn and waste textile"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "0058f6e7-333e-307a-a3d0-9e8aa96e63cf",
+        "name": "market for waste yarn and waste textile | waste yarn and waste textile | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 2
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "3ce1a817-4ae8-4edc-bf8b-cb1b5d853410",
+        "flowType": "PRODUCT_FLOW",
+        "name": "packaging film, low density polyethylene"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "cd9017ae-0b89-5ca8-abcf-8554c295e78f",
+        "name": "Hoodie distribution",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "a68c4922-5c17-3a75-bb29-90fc1d5d328c",
+        "name": "market for packaging film, low density polyethylene | packaging film, low density polyethylene | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 3
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "068bf76a-bfaa-435c-85ed-3d2bb2c4bb4f",
+        "flowType": "PRODUCT_FLOW",
+        "name": "transport, freight, inland waterways, barge"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "cd9017ae-0b89-5ca8-abcf-8554c295e78f",
+        "name": "Hoodie distribution",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "6adfcce0-f2ab-3d4b-95f6-bef847effaf0",
+        "name": "market for transport, freight, inland waterways, barge | transport, freight, inland waterways, barge | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 4
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "fb655769-10d8-446b-87f8-44ca60e20ed9",
+        "flowType": "PRODUCT_FLOW",
+        "name": "transport, freight, lorry 16-32 metric ton, EURO4"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "cd9017ae-0b89-5ca8-abcf-8554c295e78f",
+        "name": "Hoodie distribution",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "5ba80a2e-8e1b-34f4-93c7-a53bd40cc619",
+        "name": "market for transport, freight, lorry 16-32 metric ton, EURO4 | transport, freight, lorry 16-32 metric ton, EURO4 | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 5
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "2741cea8-327f-4e0f-9401-b10858dc68f8",
+        "flowType": "PRODUCT_FLOW",
+        "name": "transport, freight, sea, container ship"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "cd9017ae-0b89-5ca8-abcf-8554c295e78f",
+        "name": "Hoodie distribution",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "ab0765e4-4652-3396-851b-51105da2126c",
+        "name": "market for transport, freight, sea, container ship | transport, freight, sea, container ship | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 6
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "7ee0ddc3-924d-4339-b9bf-7856af6a698f",
+        "flowType": "WASTE_FLOW",
+        "name": "waste polyethylene"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "cd9017ae-0b89-5ca8-abcf-8554c295e78f",
+        "name": "Hoodie distribution",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "518f8f99-4af4-3f80-979f-09d56c05121d",
+        "name": "market for waste polyethylene | waste polyethylene | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 2
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, medium voltage"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+        "name": "Clothes washing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "ca57a645-12e6-37c8-bbfb-cec00e47ded6",
+        "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 3
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, medium voltage"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+        "name": "Clothes washing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "ca57a645-12e6-37c8-bbfb-cec00e47ded6",
+        "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 4
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "3fc068d9-71cf-5f55-8e15-1675bbc38caf",
+        "flowType": "PRODUCT_FLOW",
+        "name": "non-ionic surfactant"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+        "name": "Clothes washing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "479cba99-2bb3-362e-be97-c57b367a33fd",
+        "name": "market for non-ionic surfactant | non-ionic surfactant | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 5
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "c5adb1fb-872e-4446-a3bb-c4b61aa4bd45",
+        "flowType": "PRODUCT_FLOW",
+        "name": "tap water"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+        "name": "Clothes washing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "242cdfa3-a6c6-3330-9b6b-d3de16eee48f",
+        "name": "market for tap water | tap water | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 6
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "f33b4dc5-f3af-4ca8-aeff-3deeb7159ec1",
+        "flowType": "WASTE_FLOW",
+        "name": "wastewater, from residence"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+        "name": "Clothes washing",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "fe6d904b-a415-34c3-b635-a8fe01f4e46a",
+        "name": "market for wastewater, from residence | wastewater, from residence | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 2
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "27da8130-82ba-485c-a800-b89efdcb0491",
+        "flowType": "WASTE_FLOW",
+        "name": "municipal solid waste"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "1006efc3-7a68-5957-8c4d-a7780942a174",
+        "name": "Hoodie end of life",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "401bb702-0f21-3b2f-aabb-b1f17a7168c5",
+        "name": "market for municipal solid waste | municipal solid waste | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 2
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "cf73ee01-58b0-5bdf-b707-197f12d74bcf",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Manufactured hoodie"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+        "name": "Hoodie life cycle",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+        "name": "Hoodie manufacturing",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 3
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "e4f06566-d6c0-593d-a3f3-5365e18e3b88",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Hoodie distribution to Berlin"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+        "name": "Hoodie life cycle",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "cd9017ae-0b89-5ca8-abcf-8554c295e78f",
+        "name": "Hoodie distribution",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 4
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "d242a95b-33c2-567e-806f-681b0471b86e",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Washed clothes"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+        "name": "Hoodie life cycle",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+        "name": "Clothes washing",
+        "processType": "UNIT_PROCESS"
+      }
+    },
+    {
+      "exchange": {
+        "internalId": 5
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "f141cfec-1097-595a-a80b-16e03bf2b3dc",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Hoodie disposal"
+      },
+      "process": {
+        "@type": "Process",
+        "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+        "name": "Hoodie life cycle",
+        "processType": "UNIT_PROCESS"
+      },
+      "provider": {
+        "@type": "Process",
+        "@id": "1006efc3-7a68-5957-8c4d-a7780942a174",
+        "name": "Hoodie end of life",
+        "processType": "UNIT_PROCESS"
+      }
+    }
+  ],
+  "processes": [
+    {
+      "@type": "Process",
+      "@id": "2c69ba3f-0149-50a7-b4d9-41e443f648dc",
+      "name": "Yarn production, organic cotton",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "461dd4a9-7108-376d-8605-d65a11eb4283",
+      "name": "market for fibre, cotton, organic | fibre, cotton, organic | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "d14c6160-4317-3cc4-9782-eba93a251fe0",
+      "name": "market group for electricity, low voltage | electricity, low voltage | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "7c512281-452e-38e8-9873-d683b6b8c9c7",
+      "name": "market for diesel, burned in diesel-electric generating set, 18.5kW | diesel, burned in diesel-electric generating set, 18.5kW | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "6d478613-f3c2-36b6-9046-7bb5d6cef7d0",
+      "name": "market for building, hall | building, hall | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "85030666-318d-3faa-bdc5-8952c7f381d6",
+      "name": "market for lubricating oil | lubricating oil | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "23e9c8fb-84ec-38f6-91f0-38826d90fc16",
+      "name": "market for waste mineral oil | waste mineral oil | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "0058f6e7-333e-307a-a3d0-9e8aa96e63cf",
+      "name": "market for waste yarn and waste textile | waste yarn and waste textile | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "44e5a63c-27eb-5bc5-a88b-15025c643262",
+      "name": "Knitting and dyeing, organic cotton",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "33e79175-3d8c-3f6d-b5b6-0abffa0683bc",
+      "name": "batch dyeing, fibre, cotton | batch dyeing, fibre, cotton | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "4345fb88-78c5-5dd6-afc7-8b14dacaff7c",
+      "name": "Hoodie manufacturing",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "099b9270-ec42-358b-a08e-0eb3adf69cc0",
+      "name": "market for brass | brass | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "fb4f39a0-b5c9-3a06-9a0b-ac5ee74cb7fc",
+      "name": "market for metal working, average for copper product manufacturing | metal working, average for copper product manufacturing | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "f57cd871-b070-3def-94fa-0b1ffedeb2ba",
+      "name": "market for polyester resin, unsaturated | polyester resin, unsaturated | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "f584a684-637c-379d-a0aa-4b569557b057",
+      "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "cfbf4fbe-a9bf-3a88-bdb4-4c43cc4ae7e3",
+      "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "5ba80a2e-8e1b-34f4-93c7-a53bd40cc619",
+      "name": "market for transport, freight, lorry 16-32 metric ton, EURO4 | transport, freight, lorry 16-32 metric ton, EURO4 | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "cd9017ae-0b89-5ca8-abcf-8554c295e78f",
+      "name": "Hoodie distribution",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "a68c4922-5c17-3a75-bb29-90fc1d5d328c",
+      "name": "market for packaging film, low density polyethylene | packaging film, low density polyethylene | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "6adfcce0-f2ab-3d4b-95f6-bef847effaf0",
+      "name": "market for transport, freight, inland waterways, barge | transport, freight, inland waterways, barge | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "ab0765e4-4652-3396-851b-51105da2126c",
+      "name": "market for transport, freight, sea, container ship | transport, freight, sea, container ship | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "518f8f99-4af4-3f80-979f-09d56c05121d",
+      "name": "market for waste polyethylene | waste polyethylene | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+      "name": "Clothes washing",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "ca57a645-12e6-37c8-bbfb-cec00e47ded6",
+      "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "479cba99-2bb3-362e-be97-c57b367a33fd",
+      "name": "market for non-ionic surfactant | non-ionic surfactant | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "242cdfa3-a6c6-3330-9b6b-d3de16eee48f",
+      "name": "market for tap water | tap water | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "fe6d904b-a415-34c3-b635-a8fe01f4e46a",
+      "name": "market for wastewater, from residence | wastewater, from residence | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "1006efc3-7a68-5957-8c4d-a7780942a174",
+      "name": "Hoodie end of life",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "401bb702-0f21-3b2f-aabb-b1f17a7168c5",
+      "name": "market for municipal solid waste | municipal solid waste | Cutoff, U",
+      "processType": "UNIT_PROCESS"
+    },
+    {
+      "@type": "Process",
+      "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+      "name": "Hoodie life cycle",
+      "processType": "UNIT_PROCESS"
+    }
+  ],
+  "refExchange": {
+    "internalId": 1
+  },
+  "refProcess": {
+    "@type": "Process",
+    "@id": "68aeb7ce-2c85-5301-8710-788956ab386f",
+    "name": "Hoodie life cycle",
+    "processType": "UNIT_PROCESS"
+  },
+  "targetAmount": 1.0,
+  "targetFlowProperty": {
+    "@type": "FlowProperty",
+    "@id": "01846770-4cfe-4a25-8ad9-919d8d378345",
+    "name": "Number of items"
+  },
+  "targetUnit": {
+    "@type": "Unit",
+    "@id": "6dabe201-aaac-4509-92f0-d00c26cb72ab",
+    "name": "Item(s)"
+  },
+  "version": "01.00.000"
+}

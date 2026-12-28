@@ -1,0 +1,228 @@
+{
+  "@type": "Process",
+  "@id": "141510f5-4536-5edb-834f-e097ca9265ee",
+  "category": "Organic cotton hoodie",
+  "description": "Report Table 8, per kg of machine capacity washed.",
+  "exchanges": [
+    {
+      "amount": 1.0,
+      "flow": {
+        "@type": "Flow",
+        "@id": "d242a95b-33c2-567e-806f-681b0471b86e",
+        "flowType": "PRODUCT_FLOW",
+        "name": "Washed clothes"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 1,
+      "isInput": false,
+      "isQuantitativeReference": true,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.32,
+      "amountFormula": "wash_electricity",
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "ca57a645-12e6-37c8-bbfb-cec00e47ded6",
+        "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, medium voltage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "f6811440-ee37-11de-8a39-0800200c9a66",
+        "name": "Energy"
+      },
+      "internalId": 2,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "86ad2244-1f0e-4912-af53-7865283103e4",
+        "name": "kWh"
+      }
+    },
+    {
+      "amount": 0.0,
+      "amountFormula": "0.73*tumble_dryer",
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "ca57a645-12e6-37c8-bbfb-cec00e47ded6",
+        "name": "market for electricity, medium voltage | electricity, medium voltage | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "759b89bd-3aa6-42ad-b767-5bb9ef5d331d",
+        "flowType": "PRODUCT_FLOW",
+        "name": "electricity, medium voltage"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "f6811440-ee37-11de-8a39-0800200c9a66",
+        "name": "Energy"
+      },
+      "internalId": 3,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "86ad2244-1f0e-4912-af53-7865283103e4",
+        "name": "kWh"
+      }
+    },
+    {
+      "amount": 0.011428571,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "479cba99-2bb3-362e-be97-c57b367a33fd",
+        "name": "market for non-ionic surfactant | non-ionic surfactant | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "3fc068d9-71cf-5f55-8e15-1675bbc38caf",
+        "flowType": "PRODUCT_FLOW",
+        "name": "non-ionic surfactant"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 4,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 13.0,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "242cdfa3-a6c6-3330-9b6b-d3de16eee48f",
+        "name": "market for tap water | tap water | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "c5adb1fb-872e-4446-a3bb-c4b61aa4bd45",
+        "flowType": "PRODUCT_FLOW",
+        "name": "tap water"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-11da-a746-0800200b9a66",
+        "name": "Mass"
+      },
+      "internalId": 5,
+      "isInput": true,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "20aadc24-a391-41cf-b340-3e4529f44bde",
+        "name": "kg"
+      }
+    },
+    {
+      "amount": 0.01248,
+      "defaultProvider": {
+        "@type": "Process",
+        "@id": "fe6d904b-a415-34c3-b635-a8fe01f4e46a",
+        "name": "market for wastewater, from residence | wastewater, from residence | Cutoff, U",
+        "processType": "UNIT_PROCESS"
+      },
+      "flow": {
+        "@type": "Flow",
+        "@id": "f33b4dc5-f3af-4ca8-aeff-3deeb7159ec1",
+        "flowType": "WASTE_FLOW",
+        "name": "wastewater, from residence"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-22da-a746-0800200c9a66",
+        "name": "Volume"
+      },
+      "internalId": 6,
+      "isInput": false,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "1c3a9695-398d-4b1f-b07e-a8715b610f70",
+        "name": "m3"
+      }
+    },
+    {
+      "amount": 0.00052,
+      "flow": {
+        "@type": "Flow",
+        "@id": "075e433b-4be4-448e-9510-9a5029c1ce94",
+        "flowType": "ELEMENTARY_FLOW",
+        "name": "Water"
+      },
+      "flowProperty": {
+        "@type": "FlowProperty",
+        "@id": "93a60a56-a3c8-22da-a746-0800200c9a66",
+        "name": "Volume"
+      },
+      "internalId": 7,
+      "isInput": false,
+      "isQuantitativeReference": false,
+      "unit": {
+        "@type": "Unit",
+        "@id": "1c3a9695-398d-4b1f-b07e-a8715b610f70",
+        "name": "m3"
+      }
+    }
+  ],
+  "lastChange": "2026-12-28T00:00:00Z",
+  "lastInternalId": 7,
+  "location": {
+    "@type": "Location",
+    "@id": "5f02f088-9301-3d7b-a1ac-972c11bf3e7d",
+    "name": "Germany"
+  },
+  "name": "Clothes washing",
+  "parameters": [
+    {
+      "@type": "Parameter",
+      "@id": "25ea7d9d-a521-5ea8-beec-18068e6c5add",
+      "description": "kWh per kg: 0.19 at 40 C, 0.32 at 60 C, 0.41 at 90 C",
+      "isInputParameter": true,
+      "lastChange": "2026-12-28T00:00:00Z",
+      "name": "wash_electricity",
+      "parameterScope": "PROCESS_SCOPE",
+      "value": 0.32,
+      "version": "01.00.000"
+    },
+    {
+      "@type": "Parameter",
+      "@id": "c0b5d2a5-f642-59a7-9311-363aba907865",
+      "description": "1 = tumble-dried, 0 = air-dried (base case)",
+      "isInputParameter": true,
+      "lastChange": "2026-12-28T00:00:00Z",
+      "name": "tumble_dryer",
+      "parameterScope": "PROCESS_SCOPE",
+      "value": 0.0,
+      "version": "01.00.000"
+    }
+  ],
+  "processType": "UNIT_PROCESS",
+  "version": "01.00.000"
+}

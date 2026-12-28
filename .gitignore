@@ -8,6 +8,8 @@ __pycache__/
 case_studies/*/*.zip
 case_studies/*/ids.txt
 bafu_case_studies/*/*.zip
+ecoinvent_case_studies/*/*.zip
+*.zolca
 
 .venv/
 .openlca-test-cache/

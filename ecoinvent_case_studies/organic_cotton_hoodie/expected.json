@@ -1,0 +1,209 @@
+{
+  "background": "ecoinvent 3.8 cutoff unit",
+  "functional_unit": {
+    "amount": 1.0,
+    "flow": "Hoodie, used for 1 year",
+    "unit": "Item(s)"
+  },
+  "process_name": "Hoodie life cycle",
+  "method_name": "EF 3.0 Method (adapted)",
+  "source": "GreenDelta, LCA Case Study: Organic cotton sweater (Loubert, 2022), Tables 2, 4 and 5",
+  "units": {
+    "Acidification": "mol H+ eq",
+    "Climate change": "kg CO2 eq",
+    "Ecotoxicity, freshwater": "CTUe",
+    "Eutrophication, freshwater": "kg P eq",
+    "Eutrophication, marine": "kg N eq",
+    "Eutrophication, terrestrial": "mol N eq",
+    "Human toxicity, cancer": "CTUh",
+    "Human toxicity, non-cancer": "CTUh",
+    "Ionising radiation": "kBq U-235 eq",
+    "Land use": "Pt",
+    "Ozone depletion": "kg CFC11 eq",
+    "Particulate matter": "disease inc.",
+    "Photochemical ozone formation": "kg NMVOC eq",
+    "Resource use, fossils": "MJ",
+    "Resource use, minerals and metals": "kg Sb eq",
+    "Water use": "m3 depriv."
+  },
+  "scenarios": {
+    "Base case": {
+      "parameters": {},
+      "published_scores": {
+        "Acidification": 0.142,
+        "Climate change": 26.0,
+        "Ecotoxicity, freshwater": 742.0,
+        "Eutrophication, freshwater": 0.0337,
+        "Eutrophication, marine": 0.12,
+        "Eutrophication, terrestrial": 0.408,
+        "Human toxicity, cancer": 2.05e-08,
+        "Human toxicity, non-cancer": 2.78e-07,
+        "Ionising radiation": 2.68,
+        "Land use": 702.0,
+        "Ozone depletion": 9.37e-07,
+        "Particulate matter": 6.58e-07,
+        "Photochemical ozone formation": 0.0815,
+        "Resource use, fossils": 331.0,
+        "Resource use, minerals and metals": 0.00036,
+        "Water use": 15.9
+      },
+      "scores": {
+        "Acidification": 0.14178965655991013,
+        "Climate change": 26.036176494196447,
+        "Ecotoxicity, freshwater": 754.7071829600674,
+        "Eutrophication, freshwater": 0.033706558801882565,
+        "Eutrophication, marine": 0.11951457620207485,
+        "Eutrophication, terrestrial": 0.4081256914077168,
+        "Human toxicity, cancer": 2.0454132094563544e-08,
+        "Human toxicity, non-cancer": 2.7218417974114267e-07,
+        "Ionising radiation": 2.680064778715182,
+        "Land use": 727.3055002485015,
+        "Ozone depletion": 9.37155095926226e-07,
+        "Particulate matter": 7.056387632533817e-07,
+        "Photochemical ozone formation": 0.08146769319223296,
+        "Resource use, fossils": 331.14751123503663,
+        "Resource use, minerals and metals": 0.00035980174444269974,
+        "Water use": 16.292852672889936
+      }
+    },
+    "Made in Odisha": {
+      "parameters": {
+        "western_grid": 0.0,
+        "eastern_grid": 1.0
+      },
+      "published_scores": {
+        "Acidification": 0.142,
+        "Climate change": 26.1,
+        "Ecotoxicity, freshwater": 745.0,
+        "Eutrophication, freshwater": 0.0337,
+        "Eutrophication, marine": 0.12,
+        "Eutrophication, terrestrial": 0.409,
+        "Human toxicity, cancer": 2.05e-08,
+        "Human toxicity, non-cancer": 2.79e-07,
+        "Ionising radiation": 2.66,
+        "Land use": 702.0,
+        "Ozone depletion": 9.36e-07,
+        "Particulate matter": 6.59e-07,
+        "Photochemical ozone formation": 0.0817,
+        "Resource use, fossils": 332.0,
+        "Resource use, minerals and metals": 0.00036,
+        "Water use": 16.0
+      },
+      "scores": {
+        "Acidification": 0.14230194954500225,
+        "Climate change": 26.122261242835208,
+        "Ecotoxicity, freshwater": 757.7342034674432,
+        "Eutrophication, freshwater": 0.03373678712441342,
+        "Eutrophication, marine": 0.11960883459208026,
+        "Eutrophication, terrestrial": 0.4091804797631903,
+        "Human toxicity, cancer": 2.0472809618441866e-08,
+        "Human toxicity, non-cancer": 2.734238900043838e-07,
+        "Ionising radiation": 2.659928263872769,
+        "Land use": 727.5159655982626,
+        "Ozone depletion": 9.362070666830795e-07,
+        "Particulate matter": 7.06990448852216e-07,
+        "Photochemical ozone formation": 0.08173217568505738,
+        "Resource use, fossils": 331.8665544856507,
+        "Resource use, minerals and metals": 0.00035979091955332766,
+        "Water use": 16.328855640785903
+      }
+    },
+    "Full load": {
+      "parameters": {
+        "filling": 6.0
+      },
+      "published_change_percent": {
+        "Climate change": -21.6,
+        "Eutrophication, freshwater": -19.0,
+        "Resource use, fossils": -22.4,
+        "Resource use, minerals and metals": -5.7
+      },
+      "scores": {
+        "Acidification": 0.12576980318663686,
+        "Climate change": 20.653212034496452,
+        "Ecotoxicity, freshwater": 613.4278841701736,
+        "Eutrophication, freshwater": 0.027018562654025975,
+        "Eutrophication, marine": 0.10724179969189396,
+        "Eutrophication, terrestrial": 0.3684117990015683,
+        "Human toxicity, cancer": 1.66394935042244e-08,
+        "Human toxicity, non-cancer": 2.0312534271163138e-07,
+        "Ionising radiation": 1.8293114550614136,
+        "Land use": 687.740148879417,
+        "Ozone depletion": 7.876209929829066e-07,
+        "Particulate matter": 5.909996723787876e-07,
+        "Photochemical ozone formation": 0.07084142973929496,
+        "Resource use, fossils": 256.8941014415934,
+        "Resource use, minerals and metals": 0.00033928386484223164,
+        "Water use": 11.431790559662929
+      }
+    },
+    "Less cycles": {
+      "parameters": {
+        "washes": 26.0
+      },
+      "published_change_percent": {
+        "Climate change": -29.4,
+        "Eutrophication, freshwater": -27.7,
+        "Resource use, fossils": -30.6,
+        "Resource use, minerals and metals": -7.9
+      },
+      "scores": {
+        "Acidification": 0.11994440195999795,
+        "Climate change": 18.695770412787187,
+        "Ecotoxicity, freshwater": 562.0535937015353,
+        "Eutrophication, freshwater": 0.02458656405480536,
+        "Eutrophication, marine": 0.10277897187001178,
+        "Eutrophication, terrestrial": 0.35397038358118094,
+        "Human toxicity, cancer": 1.5252352198646458e-08,
+        "Human toxicity, non-cancer": 1.7801303833726208e-07,
+        "Ionising radiation": 1.5199466100964285,
+        "Land use": 673.3527483813451,
+        "Ozone depletion": 7.332449555489698e-07,
+        "Particulate matter": 5.493127302425599e-07,
+        "Photochemical ozone formation": 0.06697733393823169,
+        "Resource use, fossils": 229.89286151670456,
+        "Resource use, minerals and metals": 0.00033182281771478706,
+        "Water use": 9.66413160939797
+      }
+    },
+    "Tumble-dryer": {
+      "parameters": {
+        "tumble_dryer": 1.0
+      },
+      "published_change_percent": {
+        "Climate change": 96.0,
+        "Eutrophication, freshwater": 112.7,
+        "Resource use, fossils": 104.1,
+        "Resource use, minerals and metals": 13.6
+      },
+      "scores": {
+        "Acidification": 0.19758186198866662,
+        "Climate change": 51.378471038340955,
+        "Ecotoxicity, freshwater": 954.6045275617411,
+        "Eutrophication, freshwater": 0.07148705623506797,
+        "Eutrophication, marine": 0.13756540010544555,
+        "Eutrophication, terrestrial": 0.5346582961002396,
+        "Human toxicity, cancer": 2.5373059095391296e-08,
+        "Human toxicity, non-cancer": 4.574274865310131e-07,
+        "Ionising radiation": 7.3802400218004465,
+        "Land use": 775.9764324830928,
+        "Ozone depletion": 1.5565950228830746e-06,
+        "Particulate matter": 9.15718562482451e-07,
+        "Photochemical ozone formation": 0.11276737083576199,
+        "Resource use, fossils": 676.5241714791396,
+        "Resource use, minerals and metals": 0.00041069015495516433,
+        "Water use": 22.746893540056533
+      }
+    }
+  },
+  "published_relative_tolerance": 0.01,
+  "published_change_tolerance_points": 1.5,
+  "openlca_relative_tolerance": 1e-06,
+  "known_differences": {
+    "Ecotoxicity, freshwater": "Same inventory, but the database holds EF 3.0 (adapted) from openLCA LCIA methods 2.8.0 (Dec 2025); the 2022 report used an older release. Revised factors are the likely cause, not confirmed.",
+    "Human toxicity, non-cancer": "Same inventory, but the database holds EF 3.0 (adapted) from openLCA LCIA methods 2.8.0 (Dec 2025); the 2022 report used an older release. Revised factors are the likely cause, not confirmed.",
+    "Land use": "Same inventory, but the database holds EF 3.0 (adapted) from openLCA LCIA methods 2.8.0 (Dec 2025); the 2022 report used an older release. Revised factors are the likely cause, not confirmed.",
+    "Particulate matter": "Same inventory, but the database holds EF 3.0 (adapted) from openLCA LCIA methods 2.8.0 (Dec 2025); the 2022 report used an older release. Revised factors are the likely cause, not confirmed.",
+    "Water use": "Same inventory, but the database holds EF 3.0 (adapted) from openLCA LCIA methods 2.8.0 (Dec 2025); the 2022 report used an older release. Revised factors are the likely cause, not confirmed."
+  }
+}
