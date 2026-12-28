@@ -60,13 +60,26 @@ for other locations) and a disposable database copy. It takes about a minute.
 
 - 11 of 16 base-case categories match within 0.5%, including climate change
   (26.04 against 26.0 kg CO2 eq).
-- Five differ: freshwater ecotoxicity +1.7%, non-cancer human toxicity -2.1%,
-  land use +3.6%, particulate matter +7.2%, water use +2.5%. The likely cause is
-  revised EF 3.0 factors: the database holds the December 2025 method package.
-  This has not been confirmed against the 2022 factors.
+- Five differ because the EF 3.0 factors were revised after the report. The
+  database holds method package 2.8.0 (December 2025). With package 2.1.3
+  (April 2022), all 16 match within 0.5%.
 - Scenario changes match within 1.4 percentage points. The largest gaps are in
-  climate change (for example -28.2% against -29.4% for fewer washes) and are
-  unexplained.
+  climate change (for example -28.2% against -29.4% for fewer washes). They are
+  the same with both method packages and are unexplained.
+
+| Category | 2.8.0 vs report | 2.1.3 vs report | Main change between the packages |
+|---|---|---|---|
+| Particulate matter | +7.2% | -0.05% | PM 2.5-10 um had no factors in 2.1.3 |
+| Land use | +3.6% | +0.04% | Dump-site factors had the wrong sign; a lake flow was added |
+| Water use | +2.5% | +0.13% | Factor rounded from 42.955 to 42.95, amplified by hydropower flows |
+| Human toxicity, non-cancer | -2.1% | -0.10% | 2.1.3 lists fossil carbon monoxide twice; 2.8.0 keeps the lower value |
+| Ecotoxicity, freshwater | +1.7% | -0.01% | Calcium and sulfur factors were added |
+
+The 2.1.3 scores were calculated from openLCA's matrices with SciPy, not in the
+app. Package 2.1.2 gives practically the same scores, so the exact version used
+for the report is not known. Use 2.8.0 for normal work, and 2.1.3 only to
+reproduce the report. Do not import 2.1.3 over 2.8.0 in the same database: both
+use the same ID for `EF 3.0 Method (adapted)`.
 
 In `expected.json`, `published_*` values come from the report and are the
 independent reference. `scores` are saved results of this model and only guard
